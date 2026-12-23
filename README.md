@@ -166,34 +166,6 @@ RETURN
 
 ---
 
-## 📁 Repository Structure
-
-```
-📦 nz-retail-forecasting-powerbi
- ┣ 📂 data           # Source CSV files
- ┣ 📂 images         # Dashboard screenshots used in this README
- ┣ 📜 NZ_Retail_Forecasting.pbix
- ┗ 📜 README.md
-```
-
----
-
-## ▶️ How to Use
-
-1. Download the repository.
-2. Open the `.pbix` file in Power BI Desktop.
-3. If asked, point the data source to the `data` folder and click **Refresh**.
-4. Use the **Region** and **Category** slicers to explore each page.
-
----
-
-## ⚠️ Limitations
-
-- The data is simulated, so results are illustrative.
-- The forecast is a statistical baseline, not a machine-learning model. It cannot see promotions or new stores.
-
----
-
 ## 🧠 What I Learned
 
 - Designing a star schema and handling snapshot data correctly.
