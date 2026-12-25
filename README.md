@@ -179,7 +179,7 @@ RETURN
 
 ### 👤 Author
 
-**Nike** · Data & BI Analyst · New Zealand
+**Nika** · Data & BI Analyst · New Zealand
 
 
 
